@@ -1,0 +1,130 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #222;
+}
+
+/* Navbar */
+.navbar {
+    padding: 15px 30px;
+    background: #0b1f3a !important;
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #fff !important;
+}
+
+.nav-link {
+    color: #fff !important;
+    margin-left: 15px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #ffd700 !important;
+}
+
+/* Banner */
+.banner {
+    height: 80vh;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.banner::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+}
+
+.banner div {
+    position: relative;
+    z-index: 2;
+}
+
+.banner h1 {
+    font-size: 4rem;
+    font-weight: bold;
+}
+
+.banner p {
+    font-size: 1.3rem;
+}
+
+/* Títulos */
+h2 {
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #0b1f3a;
+}
+
+/* Cards */
+.card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card img {
+    height: 220px;
+    object-fit: cover;
+}
+
+.card-body {
+    text-align: center;
+    padding: 20px;
+}
+
+.card-title {
+    font-weight: bold;
+    color: #0b1f3a;
+}
+
+/* Seção extra */
+section {
+    padding: 40px 0;
+}
+
+.img-fluid {
+    border-radius: 12px;
+}
+
+/* Rodapé */
+footer {
+    background: #0b1f3a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .banner h1 {
+        font-size: 2.5rem;
+    }
+
+    .banner p {
+        font-size: 1rem;
+    }
+
+    .nav-link {
+        margin-left: 0;
+    }
+}
